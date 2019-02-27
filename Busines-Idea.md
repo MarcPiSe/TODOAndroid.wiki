@@ -1,0 +1,1 @@
+La nostra aplicacio sera un forum on un grup d'usuaris amb drets podran penjar renenyes, i la resta d'usuaris (inclosos els que tenen els drets de penjar resenyes) podran llegir, comentar i puntuar aquestes.
